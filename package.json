@@ -87,7 +87,7 @@
     "citty": "^0.2.2",
     "parse5": "^8.0.1",
     "picocolors": "^1.1.1",
-    "playwright": "1.64.1"
+    "playwright": "1.65.2"
   },
   "devDependencies": {
     "@types/node": "26.6.5",

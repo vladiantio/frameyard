@@ -10,6 +10,10 @@ contract change may ship in a minor release and is called out explicitly below.
 
 ## [Unreleased]
 
+### Changed
+
+- Upgrade Playwright from 1.64.1 to 1.65.2, including the pinned Chromium build used for preview, capture, and production rendering.
+
 ## [0.14.0] - 2026-11-20
 
 ### Added
